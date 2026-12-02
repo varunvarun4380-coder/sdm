@@ -1,3 +1,3 @@
 console.log("Hello World!");
-console.log("Welcome ");
-console.log("My  Node.js project.");
+console.log("Welcome to my project!");
+console.log("My first Node.js project.");
